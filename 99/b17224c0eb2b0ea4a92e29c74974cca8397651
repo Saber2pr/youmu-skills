@@ -1,0 +1,19 @@
+article-writing-style/SKILL.md
+  s_7e6cba10f28f01::t_a347de76df2be6 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "99b17224c0eb2b0ea4a92e29c74974cca8397651",
+  "prompts": {},
+  "sessions": {
+    "s_7e6cba10f28f01": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c5-85d0-74b0-b800-4967fb87958e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "muhai <muhai.li@tuya.com>"
+    }
+  }
+}
