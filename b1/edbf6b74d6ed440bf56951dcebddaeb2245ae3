@@ -1,0 +1,20 @@
+pastel-line-art/SKILL.md
+  s_7e6cba10f28f01::t_e2b28a699fa0a4 1-2,4-10,12-42,44-49,51
+  s_7e6cba10f28f01::t_f83eadeead5e75 3,11,43,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b1edbf6b74d6ed440bf56951dcebddaeb2245ae3",
+  "prompts": {},
+  "sessions": {
+    "s_7e6cba10f28f01": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c5-85d0-74b0-b800-4967fb87958e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "muhai <muhai.li@tuya.com>"
+    }
+  }
+}
